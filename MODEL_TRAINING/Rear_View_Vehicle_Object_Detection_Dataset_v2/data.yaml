@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 12
+names: ['2-wheelers', 'bus', 'cargo van', 'jeep', 'minibus', 'person', 'sedan', 'suv', 'tricycle', 'truck', 'utility vehicle', 'van']
+
+roboflow:
+  workspace: multilayervehicle
+  project: back-camera-new-gm1lk
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/multilayervehicle/back-camera-new-gm1lk/dataset/3
