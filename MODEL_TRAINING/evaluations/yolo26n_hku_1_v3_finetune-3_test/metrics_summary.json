@@ -1,0 +1,19 @@
+{
+  "checkpoint": "MODEL_TRAINING/runs/yolo26n_hku_1_v3_finetune-3/weights/best.pt",
+  "device": "0",
+  "imgsz": 960,
+  "metrics": {
+    "metrics/precision(B)": 0.7930376926491205,
+    "metrics/recall(B)": 0.7828736567497003,
+    "metrics/mAP50(B)": 0.8305679349221303,
+    "metrics/mAP50-95(B)": 0.6576503523520466,
+    "fitness": 0.6576503523520466
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.570710355999619,
+    "inference": 2.978396416578224,
+    "loss": 0.00039152293722358866,
+    "postprocess": 0.34888302935383475
+  },
+  "prediction_confidence": 0.25
+}

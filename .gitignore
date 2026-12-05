@@ -12,5 +12,10 @@ __pycache__/
 **/labels/
 MODEL_TRAINING/pov_frames*/
 MODEL_TRAINING/video_reviews/
-MODEL_TRAINING/evaluations/
 /haha.txt
+!/MODEL_TRAINING/runs/yolo26n_hku_1_v3_finetune-3/weights/best.pt
+!/MODEL_TRAINING/runs/yolo26n_hku_1_v5_finetune/weights/best.pt
+!/MODEL_TRAINING/slide_detection_03.png
+!/MODEL_TRAINING/slide_detection_04.png
+!/MODEL_TRAINING/slide_detection_05.png
+!/MODEL_TRAINING/slide_detection_06.png
